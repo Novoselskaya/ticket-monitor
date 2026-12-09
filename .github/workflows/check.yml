@@ -2,7 +2,8 @@ name: Check tickets
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # Минуты 2, 7, 12… — не в начале часа, когда GitHub часто пропускает запуск.
+    - cron: "2/5 * * * *"
   workflow_dispatch:
 
 concurrency:
