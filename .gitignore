@@ -1,0 +1,4 @@
+__pycache__/
+changes.log
+config.local.json
+*.pyc

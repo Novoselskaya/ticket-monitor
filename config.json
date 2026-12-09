@@ -1,0 +1,77 @@
+{
+  "interval_minutes": 5,
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "sites": [
+    {
+      "name": "Щелкунчик, 20.12.2026 18:00",
+      "url": "https://widget.btickets.ru/event/12747"
+    },
+    {
+      "name": "Событие 12748",
+      "url": "https://widget.btickets.ru/event/12748"
+    },
+    {
+      "name": "Щелкунчик, 22.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12749"
+    },
+    {
+      "name": "Щелкунчик, 23.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12751"
+    },
+    {
+      "name": "Щелкунчик, 24.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12752"
+    },
+    {
+      "name": "Щелкунчик, 25.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12754"
+    },
+    {
+      "name": "Событие 12753",
+      "url": "https://widget.btickets.ru/event/12753"
+    },
+    {
+      "name": "Событие 12755",
+      "url": "https://widget.btickets.ru/event/12755"
+    },
+    {
+      "name": "Событие 12756",
+      "url": "https://widget.btickets.ru/event/12756"
+    },
+    {
+      "name": "Щелкунчик, 26.12.2026 11:00",
+      "url": "https://widget.btickets.ru/event/12757"
+    },
+    {
+      "name": "Рождественская кантата, 26.12.2026 15:00",
+      "url": "https://widget.btickets.ru/event/12758"
+    },
+    {
+      "name": "Щелкунчик, 26.12.2026 18:00",
+      "url": "https://widget.btickets.ru/event/12759"
+    },
+    {
+      "name": "Щелкунчик, 27.12.2026 11:00",
+      "url": "https://widget.btickets.ru/event/12760"
+    },
+    {
+      "name": "Событие 12761",
+      "url": "https://widget.btickets.ru/event/12761"
+    },
+    {
+      "name": "Щелкунчик, 27.12.2026 18:00",
+      "url": "https://widget.btickets.ru/event/12762"
+    },
+    {
+      "name": "Щелкунчик, 28.12.2026 11:00",
+      "url": "https://widget.btickets.ru/event/12763"
+    },
+    {
+      "name": "Щелкунчик, 28.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12764"
+    }
+  ]
+}

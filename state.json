@@ -1,0 +1,202 @@
+{
+  "sites": {
+    "https://widget.btickets.ru/event/12747": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 20.12.2026 18:00",
+      "url": "https://widget.btickets.ru/event/12747",
+      "status": "available",
+      "free": 1,
+      "places": [
+        {
+          "key": "seat:6511272",
+          "text": "Балкон левая сторона, ряд 1, место 20 — 200 ₽"
+        }
+      ],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "20.12.2026 18:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:44"
+    },
+    "https://widget.btickets.ru/event/12748": {
+      "name": "Событие 12748",
+      "url": "https://widget.btickets.ru/event/12748",
+      "status": "missing",
+      "free": 0,
+      "places": [],
+      "title": "",
+      "when": "",
+      "place": "",
+      "checked_at": "2026-12-09 14:10:44"
+    },
+    "https://widget.btickets.ru/event/12749": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 22.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12749",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "22.12.2026 19:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:44"
+    },
+    "https://widget.btickets.ru/event/12751": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 23.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12751",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "23.12.2026 19:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:45"
+    },
+    "https://widget.btickets.ru/event/12752": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 24.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12752",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "24.12.2026 19:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:46"
+    },
+    "https://widget.btickets.ru/event/12754": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 25.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12754",
+      "status": "available",
+      "free": 1,
+      "places": [
+        {
+          "key": "seat:6519144",
+          "text": "Бенуар, ряд 1, место 20 — 1000 ₽"
+        }
+      ],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "25.12.2026 19:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:46"
+    },
+    "https://widget.btickets.ru/event/12753": {
+      "name": "Событие 12753",
+      "url": "https://widget.btickets.ru/event/12753",
+      "status": "missing",
+      "free": 0,
+      "places": [],
+      "title": "",
+      "when": "",
+      "place": "",
+      "checked_at": "2026-12-09 14:10:47"
+    },
+    "https://widget.btickets.ru/event/12755": {
+      "name": "Событие 12755",
+      "url": "https://widget.btickets.ru/event/12755",
+      "status": "missing",
+      "free": 0,
+      "places": [],
+      "title": "",
+      "when": "",
+      "place": "",
+      "checked_at": "2026-12-09 14:10:47"
+    },
+    "https://widget.btickets.ru/event/12756": {
+      "name": "Событие 12756",
+      "url": "https://widget.btickets.ru/event/12756",
+      "status": "missing",
+      "free": 0,
+      "places": [],
+      "title": "",
+      "when": "",
+      "place": "",
+      "checked_at": "2026-12-09 14:10:47"
+    },
+    "https://widget.btickets.ru/event/12757": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 26.12.2026 11:00",
+      "url": "https://widget.btickets.ru/event/12757",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "26.12.2026 11:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:48"
+    },
+    "https://widget.btickets.ru/event/12758": {
+      "name": "Концерт \"РОЖДЕСТВЕНСКАЯ КАНТАТА\", 26.12.2026 15:00",
+      "url": "https://widget.btickets.ru/event/12758",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "Концерт \"РОЖДЕСТВЕНСКАЯ КАНТАТА\"",
+      "when": "26.12.2026 15:00",
+      "place": "Малый зал",
+      "checked_at": "2026-12-09 14:10:48"
+    },
+    "https://widget.btickets.ru/event/12759": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 26.12.2026 18:00",
+      "url": "https://widget.btickets.ru/event/12759",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "26.12.2026 18:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:49"
+    },
+    "https://widget.btickets.ru/event/12760": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 27.12.2026 11:00",
+      "url": "https://widget.btickets.ru/event/12760",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "27.12.2026 11:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:50"
+    },
+    "https://widget.btickets.ru/event/12761": {
+      "name": "Событие 12761",
+      "url": "https://widget.btickets.ru/event/12761",
+      "status": "missing",
+      "free": 0,
+      "places": [],
+      "title": "",
+      "when": "",
+      "place": "",
+      "checked_at": "2026-12-09 14:10:50"
+    },
+    "https://widget.btickets.ru/event/12762": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 27.12.2026 18:00",
+      "url": "https://widget.btickets.ru/event/12762",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "27.12.2026 18:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:51"
+    },
+    "https://widget.btickets.ru/event/12763": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 28.12.2026 11:00",
+      "url": "https://widget.btickets.ru/event/12763",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "28.12.2026 11:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:51"
+    },
+    "https://widget.btickets.ru/event/12764": {
+      "name": "П.И. Чайковский ЩЕЛКУНЧИК, 28.12.2026 19:00",
+      "url": "https://widget.btickets.ru/event/12764",
+      "status": "sold_out",
+      "free": 0,
+      "places": [],
+      "title": "П.И. Чайковский ЩЕЛКУНЧИК",
+      "when": "28.12.2026 19:00",
+      "place": "Театр оперы и балета",
+      "checked_at": "2026-12-09 14:10:52"
+    }
+  },
+  "updated_at": "2026-12-09 14:10:52"
+}
