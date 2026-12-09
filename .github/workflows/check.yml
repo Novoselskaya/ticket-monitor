@@ -1,10 +1,10 @@
 name: Check tickets
 
 on:
-  schedule:
-    # Минуты 2, 7, 12… — не в начале часа, когда GitHub часто пропускает запуск.
-    - cron: "2/5 * * * *"
   workflow_dispatch:
+  # Запасной запуск, если смена оборвётся. Основной ритм держит цикл ниже.
+  schedule:
+    - cron: "17 */6 * * *"
 
 concurrency:
   group: ticket-check
@@ -12,23 +12,39 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check ticket pages
+      - name: Watch for new tickets
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python monitor.py --once
-      - name: Save seen tickets
         run: |
-          git add state.json
-          git diff --cached --quiet && exit 0
-          git -c user.name="Novoselskaya" -c user.email="Novoselskaya@users.noreply.github.com" commit -m "Update ticket state"
-          git push
+          deadline=$((SECONDS + 320 * 60))
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            echo "---- check $(date -u +%H:%M:%S) ----"
+            python monitor.py --once || echo "check failed"
+            git add state.json
+            if ! git diff --cached --quiet; then
+              git -c user.name="Novoselskaya" -c user.email="Novoselskaya@users.noreply.github.com" commit -m "Update ticket state"
+              git push origin HEAD:main
+            fi
+            remaining=$((deadline - SECONDS))
+            if [ "$remaining" -le 300 ]; then
+              break
+            fi
+            sleep 300
+          done
+      - name: Start the next watch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run "Check tickets" --ref main
